@@ -3453,7 +3453,7 @@ window.CHARACTER_TABLE = [
   "Mod": "THAT",
   "TH Mod": "Talking Heads",
   "Status": "Completed",
-  "VoiceActor": "Dark Lore Dash",
+  "VoiceActor": "itsDashStar",
   "Description": "",
   "AuditionLineA": "",
   "AuditionLineB": "",
