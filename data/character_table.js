@@ -3095,7 +3095,7 @@ window.CHARACTER_TABLE = [
   "Game": "Fallout 2",
   "Mod": "VOCK",
   "TH Mod": "Talking Heads",
-  "Status": "Work In Progress",
+  "Status": "Completed",
   "VoiceActor": "Mike Harrison-Wood",
   "Description": "Originally from Vault City, Doc Johnson is the nervous and slightly sadistic doctor of Redding.",
   "AuditionLineA": "You have a very well developed sagittal crest.",
