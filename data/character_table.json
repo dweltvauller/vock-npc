@@ -609,6 +609,27 @@
   "CompanionMod": ""
  },
  {
+  "Name": "Woody",
+  "Msg File": "dcanan",
+  "FRM file": "",
+  "Prefix": "ana",
+  "Location": "The Den",
+  "Game": "Fallout 2",
+  "Mod": "VOCK",
+  "TH Mod": "",
+  "Status": "Work In Progress",
+  "VoiceActor": "Rat Sandwich",
+  "Description": "A ghoul in a deep coma, displayed by the Great Ananias as a \"genuine mummy\" for $25 a look. If woken, he turns out to be a confused, friendly ghoul from the old days.",
+  "AuditionLineA": "",
+  "AuditionLineB": "",
+  "AuditionLineC": "",
+  "WikiLink": "https://fallout.fandom.com/wiki/Woody",
+  "ImageFile": "",
+  "InVockScope": "Yes",
+  "Companion": "",
+  "CompanionMod": ""
+ },
+ {
   "Name": "Anna Winslow",
   "Msg File": "dcanna",
   "FRM file": "anna",
